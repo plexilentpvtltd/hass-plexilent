@@ -10,6 +10,10 @@ Candidate: **0.2.0b1**, Home Assistant **2026.12.0**, Python **3.14.7**.
 - HTTP contract test uses the published `pyplexilent==0.1.1` client against a local test cloud, including all four platforms, expired-token retry, outages, reload and revoked-token reauthentication. This is not a live physical test.
 - Official `pytest-homeassistant==2026.12.0` helpers are used. The older third-party custom-component harness was incompatible and is not a dependency of this package.
 
+- Hosted [validation run](https://github.com/plexilentpvtltd/hass-plexilent/actions/runs/47042274378): hassfest, HACS (no ignored checks) and Linux tests all passed.
+- A separately extracted candidate package passed the same 38 tests with 100% coverage. This verifies packaged Python files, not the Marketplace UI installation flow.
+- First hosted run identified manifest key ordering and pytest startup alias ordering; both were corrected before the passing run.
+
 ## Live cloud checks
 
 - Existing saved refresh token successfully resumed against the production Plexilent API on December 3.
@@ -17,7 +21,6 @@ Candidate: **0.2.0b1**, Home Assistant **2026.12.0**, Python **3.14.7**.
 
 ## Remaining release gates
 
-- Passing hosted hassfest, HACS and test workflows.
 - Install the published candidate through Marketplace into a clean Home Assistant configuration, using the declared dependency from PyPI.
 - Owner completes fresh sign-in; verify restart retains the account and entity IDs.
 - With the owner's test home online, observe actual light power/brightness/white/color, switch power, fan power/speed and curtain open/close/stop/position. Cloud command acknowledgements alone do not satisfy this gate.

@@ -14,7 +14,7 @@ This is maintained by Plexilent and distributed as a custom integration. It uses
 
 [Open Plexilent in Marketplace](https://my.home-assistant.io/redirect/marketplace_repository/?owner=plexilentpvtltd&repository=hass-plexilent&category=integration)
 
-Until catalog approval, this link offers to add the repository as a custom repository. You can also add `https://github.com/plexilentpvtltd/hass-plexilent` manually in Marketplace as an **Integration**. Install a released version.
+Until catalog approval, this link offers to add the repository as a custom repository. You can also add `https://github.com/plexilentpvtltd/hass-plexilent` manually in Marketplace as an **Integration**. Install a released version. During candidate testing, select `0.2.0b1`; you may need to enable beta versions for this repository. A stable release is pending the physical checks in `docs/ACCEPTANCE.md`.
 
 Then go to **Settings → Devices & services → Add integration → Plexilent** and enter your Plexilent email and password. The password is used for sign-in and is not retained in the configuration; the saved refresh token permits future connections. Protect your Home Assistant configuration and backups because they contain that token.
 
