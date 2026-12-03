@@ -11,12 +11,12 @@
   "documentation": "https://github.com/plexilentpvtltd/hass-plexilent",
   "integration_type": "hub",
   "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/plexilentpvtltd/hass-plexilent/issues",
   "loggers": [
     "pyplexilent"
   ],
   "requirements": [
     "pyplexilent==0.1.1"
   ],
-  "version": "0.2.0b1",
-  "issue_tracker": "https://github.com/plexilentpvtltd/hass-plexilent/issues"
+  "version": "0.2.0b1"
 }

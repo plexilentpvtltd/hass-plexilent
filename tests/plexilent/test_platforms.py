@@ -112,3 +112,13 @@ async def test_reload_and_remove_do_not_unlink_account(hass, client, entry):
     assert not hass.states.async_entity_ids("switch")
     assert not hass.states.async_entity_ids("fan")
     assert not hass.states.async_entity_ids("cover")
+
+
+async def test_fan_unknown_speed(hass, client, entry):
+    """An on fan with no speed does not invent a percentage."""
+    client.devices.return_value = [
+        replace(d, speed=None) if d.type == "fan" else d for d in DEVICES
+    ]
+    await setup_integration(hass, entry)
+    assert hass.states.is_state("fan.fan", "on")
+    assert hass.states.get("fan.fan").attributes.get("percentage") is None

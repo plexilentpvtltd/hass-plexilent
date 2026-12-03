@@ -65,7 +65,7 @@ Use Python 3.14.2 or newer. Tests use Home Assistant's official helpers pinned t
 ```sh
 uv venv --python 3.14
 uv pip install -r requirements-test.txt
-.venv/bin/pytest --cov=custom_components.plexilent --cov-report=term-missing
+.venv/bin/python scripts/test.py --cov=custom_components.plexilent --cov-report=term-missing
 .venv/bin/ruff check .
 .venv/bin/ruff format --check .
 ```

@@ -4,7 +4,7 @@ Candidate: **0.2.0b1**, Home Assistant **2026.12.0**, Python **3.14.7**.
 
 ## Automated checks
 
-- 37 tests passed on macOS arm64; 99.66% statement coverage (292/293 statements). Ruff checks and format passed.
+- 38 tests passed on macOS arm64; 100% statement coverage (293/293 statements). Ruff checks and format passed.
 - Latest Core head `877cbf7fcc2667cf82e68f272476574f09fcbc2c` verified against the closed PR's API metadata.
 - Tests cover config-flow login and errors, duplicate accounts, saved token only, reauthentication, light controls, all switch/fan/curtain actions, unknown/offline/missing states, recovery, poll/command serialization, scheduled polling, reload and removal without account-wide unlink.
 - HTTP contract test uses the published `pyplexilent==0.1.1` client against a local test cloud, including all four platforms, expired-token retry, outages, reload and revoked-token reauthentication. This is not a live physical test.
