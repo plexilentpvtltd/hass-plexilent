@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Sign in with the account you use in the Plexilent app. Your devices must be reachable through a Wi-Fi gateway.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        },
+        "data_description": {
+          "email": "The email you sign in to the app with.",
+          "password": "Your Plexilent app password. It is used once to sign in and is not stored."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reauthenticate integration",
+        "description": "Enter the password for {email} again.",
+        "data": {
+          "password": "Password"
+        },
+        "data_description": {
+          "password": "Your Plexilent app password. It is used once to sign in and is not stored."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "invalid_auth": "Invalid authentication",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "Account is already configured",
+      "reauth_successful": "Re-authentication was successful"
+    }
+  }
+}
